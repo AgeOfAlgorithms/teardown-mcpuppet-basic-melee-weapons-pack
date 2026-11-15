@@ -1,0 +1,6 @@
+name = McPuppet Basic Melee Weapons Pack Vol 1
+author = AgeOfAlgorithms and Claude
+description = 10 melee weapons for the McPuppet Inventory System (required: enable it too, then play any map, single player or multiplayer): sword, hatchet, mace, dagger and club for one hand; greatsword, battle axe, war hammer, spear and a sledgehammer for two. Each has its own power, swing time, cooldown, reach and knockback - the dagger is quick and light, the war hammer slow and crushing - and every swing is the weapon itself: what the blade passes through is hit, players (their armour taken off first) and the world (holes in wood, plaster and glass, loose things knocked away). Everyone sees every swing. Buy them from the inventory's store; dropped, they lie in the world until someone picks them up.
+tags = Gameplay, Tool
+version = 2
+preview = preview_td.jpg
